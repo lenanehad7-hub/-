@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zaytoon-library.netlify.app/sitemap.xml

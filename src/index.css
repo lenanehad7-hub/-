@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Amiri", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #F8F5EE;
+  --color-parchment: #F0EBE0;
+  --color-linen: #E6DFD1;
+  --color-rule: #D8CFC0;
+  --color-oak: #8B6E4E;
+  --color-bark: #5C5248;
+  --color-ink: #1F1B17;
+  --color-indigo-cloth: #1F2A38;
+  --color-sienna: #9A462A;
+  --color-moss: #3F513D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    direction: rtl;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.paper-note {
+  background-color: #FCF9F2;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(238, 229, 212, 0.25) 100%);
+  box-shadow: 0 1px 2px rgba(31, 27, 23, 0.06), 0 8px 20px -12px rgba(31, 27, 23, 0.14);
+}
+
+.cloth-grain {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.03) 0px,
+      rgba(255, 255, 255, 0.03) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.035) 0px,
+      rgba(0, 0, 0, 0.035) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.book-shadow {
+  box-shadow:
+    3px 4px 10px -2px rgba(31, 27, 23, 0.18),
+    -1px 1px 2px rgba(31, 27, 23, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

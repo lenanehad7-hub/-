@@ -1,0 +1,6 @@
+{
+  "name": "Linden & Leaf Books",
+  "description": "An independent neighborhood bookshop and evening reading room featuring hand-picked literary fiction, translated classics, clothbound biographies, and curated staff shelves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
